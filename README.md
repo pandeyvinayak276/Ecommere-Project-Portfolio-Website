@@ -35,12 +35,14 @@ A modern, responsive, dark-mode-first developer portfolio built with **Next.js**
 
 ## 📂 Project Structure
 
+```text
 ├── src/
 │   ├── app/              # Next.js App Router pages & global styles
 │   ├── components/       # Modular UI sections (Navbar, Hero, AboutBento, Skills, Projects, etc.)
 │   └── data/             # Centralized portfolio configuration & project metadata
 ├── public/               # Static assets & resume PDF
 └── package.json
+```
 
 ---
 
