@@ -47,7 +47,9 @@ A modern, responsive, dark-mode-first developer portfolio built with **Next.js**
 ---
 
 🚀 Getting Started Locally
+
 Prerequisites
+
 Node.js 18.17 or later
 
 npm / yarn / pnpm
@@ -69,6 +71,7 @@ npm run dev
 4. Open http://localhost:3000 in your browser to view the application.
 
 📬 Contact
+
 Name: Vinayak Pandey
 
 Program: B.Tech CSE (Artificial Intelligence & Machine Learning) — Sanskriti University
